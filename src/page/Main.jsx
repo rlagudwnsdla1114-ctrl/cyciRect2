@@ -35,6 +35,20 @@ function Main() {
         <br />
 
         <Link to="pagecolor">다크모드 페이지 이동</Link>
+
+        <br />
+        <br />
+
+        <input type="button" value="학생정보"
+
+        style={{
+            fontSize: '25px'
+        }}
+
+        onClick={() => {
+            navigate('/studentInfo')
+        }} />
+
     </>
   )
 }
